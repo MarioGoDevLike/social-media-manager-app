@@ -1,1 +1,3 @@
-# social-media-manager-app
+# socialmediamanager
+
+A new Flutter project.
